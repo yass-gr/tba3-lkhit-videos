@@ -4,7 +4,7 @@ Language: Moroccan Darija. Channel: تبع الخيط (Tba3 Lkhit).
 
 ## Long video
 
-**File:** still uploading, not here yet.
+**File:** https://github.com/yass-gr/tba3-lkhit-videos/raw/diablo/diablo-1080p-captions.mp4
 
 **Format:** 16:9, 1080p, 7:38, captions burned in
 
