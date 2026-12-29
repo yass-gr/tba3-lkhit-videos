@@ -6,7 +6,7 @@ Language: Moroccan Darija. Channel: تبع الخيط (Tba3 Lkhit).
 
 **File:** https://github.com/yass-gr/tba3-lkhit-videos/raw/saad-lamjarred/saad-lamjarred-1080p-captions.mp4
 
-**Format:** 16:9, 1080p, 6:17, captions burned in
+**Format:** 16:9, 1080p, 11:11, captions burned in
 
 **Title**
 ```text
@@ -15,26 +15,25 @@ Language: Moroccan Darija. Channel: تبع الخيط (Tba3 Lkhit).
 
 **Description**
 ```text
-سعد لمجرد: كيفاش الحكم طلع من 6 سنين لـ10 فالاستئناف، وواش سالات القضية؟
+سعد لمجرد: كيفاش 6 سنين ولات 10 فالاستئناف؟ القصة كاملة، من الأول
 
-26 شتنبر 2026، محكمة فكريتاي، حدا باريس. الحكم اللول كان ست سنين، والنيابة العامة طلبات تمنية، والمحكمة حكمات بعشرة. سعد لمجرد كيقول أنا بريء، والحكم ماشي نهائي. فهاد الفيديو كنتبعو الأرقام والقانون: جوج ملفات، وجوج أحكام، وقاعدة قليل اللي هضر عليها.
+راجل دخل للمحكمة حر، على رجليه، باغي يحيد حكم ديال ست سنين. تسع أيام من بعد، خرج الحكم: عشرة. فهاد الفيديو كنحكيو القصة من دار البشير عبدو فالرباط، للمعلم، لباريس، حتى لكريتاي فشتنبر 2026، ونفهمو القاعدة الصغيرة اللي قليل اللي عارفها.
 
-واش كنتو عارفين أن الاستئناف يقدر يزيد فالحكم؟ كتبوها لينا فالتعليقات، وبلا سبان على حتى واحد.
+واش كنتي عارف هاد القاعدة؟ كتبها لينا فالتعليقات، وبلا سبان على حتى واحد.
 
-0:00 كيفاش ستة ولات عشرة؟
-0:40 الخيط الأول: العداد
-1:23 الخيط التاني: باريس
-1:55 الخيط التالت: سان تروبي
-2:25 الخيط الرابع: ستة
-3:05 الخيط الخامس: 3 المليون
-3:39 الخيط السادس: خمسة
-4:07 الخيط السابع: عشرة
-4:46 الخيط التامن: القاعدة
-5:14 واش سالات القضية؟
+0:00 9 أيام: من 6 حتى لـ10
+1:10 ولد البشير عبدو
+2:44 باريس، أكتوبر 2016
+4:49 الحكم اللول: 6 سنين
+6:20 رجع يغني فالمغرب
+7:48 الباب تحل: 10
+8:57 القاعدة الصغيرة
+10:00 واش سالات القضية؟
 
 مهم
 سعد لمجرد كينفي التهم. الأحكام اللي هضرنا عليها ماشي نهائية: الدفاع أعلن الطعن بالنقض فملف باريس، وملف سان تروبي فيه الاستئناف. المعلومات حتى لـ27 دجنبر 2026، وما لقينا حتى قرار ديال محكمة النقض حتى لهاد التاريخ.
 أن النيابة العامة حتى هي استأنفات: استنتاج ديالنا من القاعدة القانونية، ما لقيناهش مكتوب فحتى مصدر.
+اللقطات اللي مكتوب عليها "صورة توضيحية" ماشي من هاد القضية.
 
 المصادر
 franceinfo / AFP، 26 شتنبر 2026: https://www.franceinfo.fr/societe/justice/le-chanteur-marocain-saad-lamjarred-condamne-en-appel-a-dix-ans-de-prison-pour-viol-a-paris_8211116.html
@@ -44,61 +43,82 @@ Afrik.com، 26 شتنبر 2026: https://www.afrik.com/saad-lamjarred-condamne-di
 العمق المغربي، 28 شتنبر 2026: https://al3omk.com/1191642.html
 Kohen Avocats (القاعدة القانونية): https://kohenavocats.com/saad-lamjarred-condamne-appel-dix-ans-peine-alourdie-detention-pourvoi-cassation/
 The New Arab، 11 غشت 2015 (100 مليون مشاهدة): https://www.newarab.com/news/arab-pop-star-becomes-boss-youtube
+le360 (إعادة المحاكمة، شتنبر 2026)
+Le Matin (سهرة الجديدة، يوليوز 2025)
 
-الصور (Wikimedia Commons، مقصوصة وبالأبيض والأسود)
-Saad Lamjarred Star Academy 2015، Star Academy Arabia / Endemol، CC BY 3.0
-Creteil - Palais de Justice، Didier B Sam67fr، CC BY 2.5
-Palais de justice de Créteil entrée، Nicolas Richoffer، CC BY-SA 4.0
-Palais de Justice de Paris، Carlos Delgado، CC BY-SA 3.0
+لقطات قصيرة، للتعليق والشرح، الحقوق ديالها لصحابها
+كليب لمعلم، بلا صوت: https://youtu.be/_Fwf45pIAtM
+Belpresse: سهرة الجديدة 2025: https://youtu.be/M4LOFUWogXk
+وثائقي على المحلفين: https://youtu.be/Ybq953zaaag
+وثائقي على محكمة الجنايات: https://youtu.be/Wlo9FPBFZ60
+FRANCE 24 عربي، 2016: https://youtu.be/BhfLXEPm2f0
+Hnews: محكمة كريتاي: https://youtu.be/f2pOVWYjlYU
+AFP: محكمة النقض: https://youtu.be/LvlI2wK19mU
+AFP: دراغينيان، ماي 2026: https://youtu.be/EX035Yx9Wmc
+سان تروبي من الفوق: https://youtu.be/4gioUpnpTHk
+موازين 2016: https://youtu.be/6RJXV1aCEao
+Le7tv: سعد وباه، الجديدة 2025: https://youtu.be/pH799OLlu0Y
+باريس بالليل: https://youtu.be/csF3BJ8jG-4
+FRANCE 24، 2018: https://youtu.be/BW5_JJ9K-HE
+MTVM: المحكمة فباريس: https://youtu.be/_seAVtIc87A
+وثائقي على الحبس: https://youtu.be/kO3BrlW_z30
+وثائقي على الحبس: https://youtu.be/rfK3QxPiOpE
+Super Star، الفينال: https://youtu.be/mjmN-Yc394s
+الجديدة من الفوق: https://youtu.be/YtxUYntn_bU
+#ABtalks: https://youtu.be/L4aKrBaAqRk
+FRANCE 24 عربي، شتنبر 2026: https://youtu.be/oBLJxxW6DVE
+africanews: https://youtu.be/cMLls8TUcnE
+الرباط من الفوق: https://youtu.be/HcrmuSLuyM8
+Atlasinfo، 2023: https://youtu.be/VOFuAeu0B00
+africanews: https://youtu.be/7_QCbCpMrZ4
+البشير عبدو: https://youtu.be/YxIc3f820Xs
+Madar21: سعد وباه، الجديدة 2025: https://youtu.be/l68tC3oLHXc
+Studio 2M، 2011: https://youtu.be/5hgbhUVtLZY
+موازين، الجمهور: https://youtu.be/2YfM8SgfOUU
+Super Star: https://youtu.be/xeXusiyB69U
+BFM Toulon Var، ماي 2026: https://youtu.be/zhcoXfpM-KQ
+بيروت من الفوق: https://youtu.be/0f_ew0oYOXY
+Super Star، الكاستينغ: https://youtu.be/UCUpIHkePj8
+Saad Lamjarred: https://youtu.be/sThQcGX9auU
+Rachid Show: نزهة الركراكي: https://youtu.be/TqqKb8UN0oY
+
+الصور (Wikimedia Commons، مقصوصة)
 Paris Palais de Justice Gate 02، Uoaei1، CC BY-SA 4.0
-Cour de cassation at night, Paris 3 October 2014، 최광모، CC BY-SA 4.0
-Cour de Cassation, Paris 2 April 2014، DXR، CC BY-SA 4.0
-Port (Saint-Tropez) (07)، Gzen92، CC BY-SA 4.0
-Saint-Tropez - Port de plaisance 01، Kev22، CC BY-SA 4.0
-Avenue des Champs-Élysées at night, Paris، Yann Forget، CC BY-SA 4.0
-L'escalier du Palais des Congrés à Paris، besopha، CC BY-SA 2.0
-Walls of Kasbah of Udayas and new Mohammed VI Tower (2024)، Petar Milošević، CC BY-SA 4.0
-Fleury-Mérogis Prison، Thomon، CC BY-SA 4.0
-Beach-Please-2022-crowd-stage-lights-night-performance، PinkBeachPlanet، CC BY-SA 4.0
-Neumann U87 Condenser Microphone - Studio A, In Your Ear Studios، Will Fisher from Richmond, VA, United States، CC BY-SA 2.0
-Close-up of Lady Justice statue holding scales, symbolizing justice and fairness، DP Singh Bhullar، CC BY-SA 4.0
+Close-up of Lady Justice statue، DP Singh Bhullar، CC BY-SA 4.0
+قفل وسبورة، Santeri Viinamäki، CC BY-SA 4.0
+ساعة، Sohail Aziz، CC BY 3.0
 
 الموسيقى
-'Undertow' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
 'Shadows and Dust' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
-'Nightfall' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
-'Discovery' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
 'Horizons' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
-'Signal to Noise' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
-'Sanctuary' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
-'Titan' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
 'Terminus' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
+'Nightfall' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
 
 #سعد_لمجرد #المغرب #تبع_الخيط
 ```
 
 **Tags**
 ```text
-سعد لمجرد, Saad Lamjarred, قضية سعد لمجرد, سعد لمجرد 10 سنين, سعد لمجرد الاستئناف, محكمة كريتاي, محكمة النقض, سان تروبي, القانون الفرنسي, لمعلم, أخبار سعد لمجرد, مشاهير المغرب, قضايا مغربية, قصص مغربية, وثائقي مغربي, تبع الخيط, tba3 lkhit
+سعد لمجرد, Saad Lamjarred, قضية سعد لمجرد, سعد لمجرد 10 سنين, سعد لمجرد الاستئناف, البشير عبدو, محكمة كريتاي, محكمة النقض, سان تروبي, القانون الفرنسي, لمعلم, أخبار سعد لمجرد, مشاهير المغرب, قضايا مغربية, قصص مغربية, وثائقي مغربي, تبع الخيط, tba3 lkhit
 ```
 
 ## Short 1
 
-**File:** https://github.com/yass-gr/tba3-lkhit-videos/raw/saad-lamjarred/saad-lamjarred-short-1-6-wlat-10.mp4
+**File:** https://github.com/yass-gr/tba3-lkhit-videos/raw/saad-lamjarred/saad-lamjarred-short-1-3lach-zadouh.mp4
 
-**Format:** vertical Short (9:16), 49 s
+**Format:** vertical Short (9:16), 1080p, 1:03
 
 **Title**
 ```text
-دخل بـ6 سنين وخرج بـ10.. كيفاش؟ سعد لمجرد #سعد_لمجرد #المغرب
+دخل بـ6 وخرج بـ10.. كيفاش زادوه؟ سعد لمجرد #سعد_لمجرد #المغرب
 ```
 
 **Description**
 ```text
-الاستئناف يقدر يزيد فالحكم، ولكن بشرط. سعد لمجرد كينفي التهم، والحكم ماشي نهائي. القصة كاملة فالفيديو الطويل.
-المصادر: franceinfo / AFP، Afrik.com، Kohen Avocats
-الصور: Star Academy Arabia / Endemol (CC BY 3.0)، Didier B (CC BY 2.5)، DP Singh Bhullar (CC BY-SA 4.0)
-موسيقى: 'Undertow' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
+إيلا استأنفتي بوحدك، ما يقدروش يزيدو عليك. إيوا كيفاش؟ سعد لمجرد كينفي التهم، والحكم ماشي نهائي. القصة كاملة فالفيديو الطويل.
+المصادر: franceinfo / AFP، Kohen Avocats
+لقطات: كليب لمعلم (بلا صوت)، AFP، وثائقيات على المحاكم
+موسيقى: 'Terminus' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
 ```
 
 **Tags**
@@ -108,25 +128,25 @@ Close-up of Lady Justice statue holding scales, symbolizing justice and fairness
 
 ## Short 2
 
-**File:** https://github.com/yass-gr/tba3-lkhit-videos/raw/saad-lamjarred/saad-lamjarred-short-2-wach-salat.mp4
+**File:** https://github.com/yass-gr/tba3-lkhit-videos/raw/saad-lamjarred/saad-lamjarred-short-2-rje3-ghenna.mp4
 
-**Format:** vertical Short (9:16), 40 s
+**Format:** vertical Short (9:16), 1080p, 0:51
 
 **Title**
 ```text
-واش سالات قضية سعد لمجرد؟ #سعد_لمجرد #المغرب
+رجع يغني مع باه من بعد 9 سنين.. وعام من بعد، 10 سنين #سعد_لمجرد #المغرب
 ```
 
 **Description**
 ```text
-جوج ملفات، وحتى حكم ما نهائي. سعد لمجرد كينفي التهم. المعلومات حتى لـ27 دجنبر 2026. القصة كاملة فالفيديو الطويل.
-المصادر: franceinfo / AFP، Hespress، Afrik.com
-الصور: Star Academy Arabia / Endemol (CC BY 3.0)، Yann Forget، Kev22، DXR، 최광모 (CC BY-SA 4.0)
-موسيقى: 'Signal to Noise' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
+الجديدة، يوليوز 2025: سعد والبشير عبدو فوق نفس المنصة. شتنبر 2026: الحكم. سعد لمجرد كينفي التهم، والحكم ماشي نهائي. القصة كاملة فالفيديو الطويل.
+المصادر: Le Matin، franceinfo / AFP
+لقطات: Belpresse، Le7tv، Madar21، Hnews
+موسيقى: 'Horizons' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au
 ```
 
 **Tags**
 ```text
-سعد لمجرد, Saad Lamjarred, قضية سعد لمجرد, محكمة النقض, سان تروبي, القانون الفرنسي, أخبار سعد لمجرد, المغرب, تبع الخيط
+سعد لمجرد, Saad Lamjarred, البشير عبدو, عزيز وغالي, سهرة الجديدة 2025, قضية سعد لمجرد, أخبار سعد لمجرد, المغرب, تبع الخيط
 ```
 
