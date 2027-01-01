@@ -59,3 +59,29 @@ Some sound effects: blood-sound (github.com/anomalyco/blood-sound, MIT)
 ```text
 مول الحانوت, مول الحانوت سوسي, علاش مول الحانوت سوسي, الحانوت, سوسي, سوس, تافراوت, بيم, بيم المغرب, BIM Maroc, الكريدي, الكارني, moul lhanout, mol l7anout, hanout maroc, épicier soussi, قصة نجاح مغربية, قصص مغربية, وثائقي مغربي, بالدارجة, تبع الخيط, tba3 lkhit
 ```
+
+## Short 1 (TikTok, Instagram, Facebook version)
+
+**File:** https://github.com/yass-gr/tba3-lkhit-videos/raw/moul-hanout/moul-hanout-short-1-tiktok-instagram-facebook.mp4
+
+**Format:** vertical (9:16), 1080p, 0:32. Put the YouTube link in the bio before posting. Post this one first.
+
+**Caption**
+```text
+قيدها عليا.. فبيم! 😂 علاش مول الحانوت ديما سوسي؟ السر كامل كاين فالقناة فاليوتوب، الرابط فالبيو 👆
+#مول_الحانوت #بيم #المغرب #ضحك_مغربي
+Music: "Ave Marimba" Kevin MacLeod (incompetech.com), CC BY 4.0
+```
+
+## Short 2 (TikTok, Instagram, Facebook version)
+
+**File:** https://github.com/yass-gr/tba3-lkhit-videos/raw/moul-hanout/moul-hanout-short-2-tiktok-instagram-facebook.mp4
+
+**Format:** vertical (9:16), 1080p, 0:32. Put the YouTube link in the bio before posting.
+
+**Caption**
+```text
+بيضة وحدة فنص الليل 😂 كينعس حدا خناشي السكر، ودارو فالجبل قد القصر. كيفاش؟! السر كامل كاين فالقناة فاليوتوب، الرابط فالبيو 👆
+#مول_الحانوت #المغرب #ضحك_مغربي
+Music: "Hidden Wonders" Kevin MacLeod (incompetech.com), CC BY 4.0
+```
